@@ -17,7 +17,7 @@ Preparing myself for a role in the cybersecurity field, I am starting this Githu
 
 ## Technical & Operative Cybersecurity
 - Hardware, OS and Code
-- Communication and Infrastructure
+- Communication and Infrastructure (Network)
 - Observation, Recognition and Simulation
 - Aggregation, Automation, Defense Architecture
 - Information Gathering Tools and Platforms
