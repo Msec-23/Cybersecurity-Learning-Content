@@ -1,30 +1,23 @@
 # Cybersecurity-Learning-Content
 
-Preparing myself for a role in the cybersecurity field, I am starting this Github-Repo to document my journey and have my own reference work. This work will be divided in two main parts: 
-- Topics related to cybersecurity
-- external Ressources
+Preparing myself for a role in the cybersecurity field, I am starting this Github-Repo to document my journey and have my own reference work. This work will be divided in two main parts that overlap. The idea is to provide two points of view to the Topic Cybersecurity, one Top-Down and another Bottom up.  
+-
 
-## Topics related to cybersecurity:
+- ## Strategy and Operational Cybersecurity (Top-Down Perspective)
+- ## Technical & Operative Cybersecurity (Bottom-Up Perspective)
 
-### Inside the maschine
 
-- ##### Hardware
-- ##### Booting Process
-
-### Programming Languages
-
-- ##### Assembler
-- ##### C
-- ##### Python
-- ##### JavaScript
-
-### Operating Systems
-
-- ##### Linux
-- ##### Windows
-
-### Databases
-
-- ##### SQL 
-
-### Networking
+## Strategy and Operational Cybersecurity
+- Governance, Risk & Compliance (GRC)
+- Defensive Security (Blue Team)
+- Offensive Security (Red Team)
+- Securing Architecture and Infrastructure
+- Application and Software Security
+- Specialized and upcoming Fields
+-
+## Technical & Operative Cybersecurity
+- Hardware, OS and Code
+- Communication and Infrastructure
+- Observation, Recognition and Simulation
+- Aggregation, Automation, Defense Architecture
+- Information Gathering Tools and Platforms
