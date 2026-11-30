@@ -8,23 +8,23 @@ Preparing myself for a role in the cybersecurity field, I am starting this Githu
 
 ### Inside the maschine
 
-##### Hardware
-##### Booting Process
+- ##### Hardware
+- ##### Booting Process
 
 ### Programming Languages
 
-##### Assembler
-##### C
-##### Python
-##### JavaScript
+- ##### Assembler
+- ##### C
+- ##### Python
+- ##### JavaScript
 
 ### Operating Systems
 
-##### Linux
-##### Windows
+- ##### Linux
+- ##### Windows
 
 ### Databases
 
-##### SQL 
+- ##### SQL 
 
 ### Networking
