@@ -16,8 +16,8 @@ Preparing myself for a role in the cybersecurity field, I am starting this Githu
 - [Specialized and upcoming Fields](<Strategy and Operational Cybersecurity/Specialized and upcoming Fields/Specialized and upcoming Fields.md>)
 
 ## Technical & Operative Cybersecurity
-- [Hardware, OS and Code]
-- [Communication and Infrastructure (Network)]
-- [Observation, Recognition and Simulation]
-- [Aggregation, Automation, Defense Architecture]
-- [Information Gathering Tools and Platforms]
+- [Hardware, OS and Code](<Technical & Operative Cybersecurity/Hardware, OS and Code/Hardware, OS and Code>)
+- [Communication and Infrastructure (Network)](<Technical & Operative Cybersecurity/Communication and Infrastructure (Network)/Communication and Infrastructure (Network).md>)
+- [Observation, Recognition and Simulation](<Technical & Operative Cybersecurity/Observation, Recognition and Simulation/Observation, Recognition and Simulation.md>)
+- [Aggregation, Automation, Defense Architecture](<Technical & Operative Cybersecurity/Aggregation, Automation, Defense Architecture/Aggregation, Automation, Defense Architecture.md>)
+- [Information Gathering Tools and Platforms](<Technical & Operative Cybersecurity/Information Gathering Tools and Platforms/Information Gathering Tools and Platforms.md>)
