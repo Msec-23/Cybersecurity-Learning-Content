@@ -8,7 +8,7 @@ Preparing myself for a role in the cybersecurity field, I am starting this Githu
 
 
 ## Strategy and Operational Cybersecurity
-- [Governance, Risk & Compliance (GRC)](Strategy and Operational Cybersecurity/Governance, Risk & Compliance (GRC)/Governance, Risk & Compliance (GRC).md)
+- [Governance, Risk & Compliance (GRC)](<Strategy and Operational Cybersecurity/Governance, Risk & Compliance (GRC)/Governance, Risk & Compliance (GRC).md>)
 - Defensive Security (Blue Team)
 - Offensive Security (Red Team)
 - Securing Architecture and Infrastructure
