@@ -14,7 +14,7 @@ Preparing myself for a role in the cybersecurity field, I am starting this Githu
 - Securing Architecture and Infrastructure
 - Application and Software Security
 - Specialized and upcoming Fields
--
+
 ## Technical & Operative Cybersecurity
 - Hardware, OS and Code
 - Communication and Infrastructure
