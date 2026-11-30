@@ -9,11 +9,11 @@ Preparing myself for a role in the cybersecurity field, I am starting this Githu
 
 ## Strategy and Operational Cybersecurity
 - [Governance, Risk & Compliance (GRC)](<Strategy and Operational Cybersecurity/Governance, Risk & Compliance (GRC)/Governance, Risk & Compliance (GRC).md>)
-- [Defensive Security (Blue Team)](<Strategy and Operational Cybersecurity/Defensive Security (Blue Team)/Defensive Security (Blue Team)>)
+- [Defensive Security (Blue Team)](<Strategy and Operational Cybersecurity/Defensive Security (Blue Team)/Defensive Security (Blue Team).md>)
 - [Offensive Security (Red Team)](<Strategy and Operational Cybersecurity/Offensive Security (Red Team)/Offensive Security (Red Team).md>)
 - [Securing Architecture and Infrastructure](<Strategy and Operational Cybersecurity/Securing Architecture and Infrastructure/Securing Architecture and Infrastructure.md>)
 - [Application and Software Security](<Strategy and Operational Cybersecurity/Application and Software Security/Application and Software Security.md>)
-- [Specialized and upcoming Fields](<Strategy and Operational Cybersecurity/Specialized and upcoming Fields/Specialized and upcoming Fields>)
+- [Specialized and upcoming Fields](<Strategy and Operational Cybersecurity/Specialized and upcoming Fields/Specialized and upcoming Fields.md>)
 
 ## Technical & Operative Cybersecurity
 - [Hardware, OS and Code]
